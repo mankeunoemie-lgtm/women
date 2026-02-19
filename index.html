@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Her Canvas | Women's Rights Through Art</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">the ART of VOICES</div>
+    <nav>
+        <a href="#history">History</a>
+        <a href="#color">Her Story</a>
+        <a href="#atelier">Atelier</a>
+        <a href="#subscription">Plans</a>
+        <a href="#paint">Paint</a>
+        <a href="#voice">Community</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Art. Voice. Revolution.</h1>
+    <p>A creative movement celebrating women's rights through color, courage and expression.</p>
+</section>
+
+<section id="history" class="section gradient1">
+    <h2>As If You Were There</h2>
+    <p>
+        Imagine standing in the 1900s surrounded by women marching for the right to vote.
+        Hear their voices rising above the crowd, demanding equality, dignity, and justice.
+        Women's rights were not given — they were fought for.
+    </p>
+
+    <p>
+        From suffrage movements to workplace equality, reproductive rights, education access,
+        and freedom of expression, women have used art as a powerful weapon of resistance.
+        Posters, murals, performance art, paintings, and digital media have all become tools
+        of empowerment.
+    </p>
+
+    <p>
+        Today, art continues to amplify women’s voices globally. It challenges stereotypes,
+        confronts injustice, and creates space for stories that were once silenced.
+    </p>
+</section>
+
+<section id="color" class="section gradient2">
+    <h2>Her Story in Color</h2>
+
+    <div class="grid">
+        <img src="images/frida kahlo 01.jpg" alt="Frida Kahlo" class="card-img">
+        <div class="card">
+            <h3>Frida Kahlo</h3>
+            <p>Explored identity, femininity, and pain through symbolic self-portraits that challenged gender expectations.</p>
+        </div>
+        
+        <img src="images/Georgia OKeeffe 02.jpg" alt="Georgia OKeeffe" class="card-img">
+        <div class="card">
+            <h3>Georgia OKeeffe</h3>
+            <p>Redefined the female gaze through powerful natural forms and abstract expression.</p>
+        </div>
+
+        <img src="images/Artemisia Gentileschi 01.jpg" alt="Artmisia Gentileschi" class="card-img">
+        <div class="card">
+            <h3>Artemisia Gentileschi</h3>
+            <p>Painted strong biblical women as symbols of resistance and justice in a male-dominated era.</p>
+        </div>
+
+        <img src="images/Barbara Kruger 01.jpeg" alt="Barbara Kruger" class="card-img">
+        <div class="card">
+            <h3>Barbara Kruger</h3>
+            <p>Used bold graphic design and text to question power, control, and gender inequality.</p>
+        </div>
+
+        <img src="images/Yayoi Kusama 04.jpg" alt="Yayoi Kusama" class="card-img">
+        <div class="card">
+            <h3>Yayoi Kusama</h3>
+            <p>Expressed psychological depth and female identity through immersive installations.</p>
+        </div>
+
+        <img src="images/Kara Walker 01.jpg" alt="Kara Walker" class="card-img">
+        <div class="card">
+            <h3>Kara Walker</h3>
+            <p>Explores race, gender, and power structures through striking visual storytelling.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="atelier" class="section gradient3">
+    <h2>The Atelier Collection</h2>
+    <p>This curated space showcases original artworks created to empower women and tell untold stories.</p>
+
+    <div class="placeholder">
+        Your paintings will be displayed here.
+    </div>
+</section>
+
+<section id="subscription" class="section gradient4">
+    <h2>Choose Your Creative Plan</h2>
+
+    <div class="pricing">
+
+        <div class="price-card">
+            <h3>Free</h3>
+            <p class="price">$0</p>
+            <ul>
+                <li>1 Artwork Upload</li>
+                <li>Community Access</li>
+                <li>Basic Profile</li>
+            </ul>
+            <button onclick="selectPlan('free')">Select</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Normal</h3>
+            <p class="price">$12/month</p>
+            <ul>
+                <li>10 Uploads</li>
+                <li>Priority Display</li>
+                <li>Email Support</li>
+            </ul>
+            <button onclick="selectPlan('normal')">Select</button>
+        </div>
+
+        <div class="price-card premium">
+            <h3>Premium</h3>
+            <p class="price">$29/month</p>
+            <ul>
+                <li>Unlimited Uploads</li>
+                <li>Homepage Feature</li>
+                <li>Artist Promotion Tools</li>
+            </ul>
+            <button onclick="selectPlan('premium')">Select</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="paint" class="section gradient5">
+    <h2>Paint Your Feelings</h2>
+    <p>Upload your artwork and express your truth.</p>
+
+    <input type="file" id="artUpload">
+    <button onclick="uploadArt()">Upload</button>
+    <p id="uploadMessage"></p>
+</section>
+
+<section id="voice" class="section gradient6">
+    <h2>Her Voice Community</h2>
+    <p>Share your experience and reflect on how art inspires you.</p>
+
+    <textarea id="commentBox" placeholder="Write your thoughts..."></textarea>
+    <button onclick="postComment()">Post</button>
+
+    <div id="commentsSection"></div>
+</section>
+
+<footer>
+    <h3>Connect With Her the ART of VOICES</h3>
+    <p>Instagram: @theartofvoicesbynm</p>
+    <p>TikTok: @theartofvoicesbynm</p>
+    <p>Email: mankeu.noemie@gmail.com</p>
+    <p>© 2026 theARTofVOICES | Created by Noemie</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
